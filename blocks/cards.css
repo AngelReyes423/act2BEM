@@ -49,8 +49,8 @@
 .card__actions {
     display: flex;
     align-items: center;
-    gap: 10px;
-    justify-content: space-between;
+    gap: 30px;
+    
 }
 .card__like {
     padding: 7px 12px;
