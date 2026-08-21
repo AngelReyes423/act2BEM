@@ -5,19 +5,3 @@ width: 208px;
   border-radius: 20px ;
 
 } 
-.footer {
-    width: 100%;
-    padding: 25px 15px;
-    margin-top: 40px;
-
-    text-align: center;
-
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.footer__text {
-    margin: 0;
-
-    color: #8f879f;
-    font-size: 13px;
-}
