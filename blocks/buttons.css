@@ -1,0 +1,12 @@
+
+.card__button {
+    background: #9c7cff;
+    color: white;
+}
+
+.card__button:hover {
+    background: #b09aff;
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(156, 124, 255, 0.35);
+}

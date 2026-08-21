@@ -1,0 +1,41 @@
+.form{
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.form__actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.form__button {
+    width: fit-content;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+  
+}
+.form__button--save {
+    background-color: #485ea7;
+    color: #fff;
+}
+
+.form__button--save:hover {
+    background-color: #3737e4;
+}
+
+
+.form__button--cancel {
+    background-color: #fc5c5c;
+    color: #fafafa;
+}
+
+.form__button--cancel:hover {
+    background-color: #fa7d7d;
+}

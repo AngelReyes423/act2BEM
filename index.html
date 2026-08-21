@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jalebem</title>
+    <link rel="stylesheet" href="./pages/index.css" />
+</head>
+
+<body>
+
+    <header>
+        <img src="./images/herta.gif" alt="" class="header__logo" />
+
+        <nav class="nav">
+            <ul class="nav__links">
+                <li class="nav__link">Iniciar sesion</li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="main">
+
+        <section class="top">
+
+            <div class="top__container">
+
+                <div class="top__left">
+                    <img class="top__image"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpt5wYr4M285NAuTnpBzmaULmV0Yc8ky7PE_S8FPafdw&s=10"
+                        alt="Meisho Doto" />
+                </div>
+
+
+                <div class="top__middle">
+
+                    <h2 class="profile__name">Meishoo</h2>
+
+                    <p class="profile__description">Uma</p>
+
+
+                    <div class="top__actions">
+
+                        <button class="user__info--edit" type="button">
+                            Edit uma
+                        </button>
+
+                        <button class="card__button" type="button">
+                            Agregar Tarjeta
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="popup__overlay" id="popupOverlay">
+
+                <div class="popup" id="popup">
+
+                    <div class="popup__title">
+                        <h2 class="popup__title-text">
+                            Añade una uma
+                        </h2>
+                    </div>
+
+
+                    <div class="popup__content">
+
+                        <form action="" class="form">
+
+                            <label for="name">
+                                Nombre
+                            </label>
+                            <input type="text" class="form__name" name="title" id="name" required />
+                            <label for="description">
+                                Descripcion
+                            </label>
+                            <input type="text" class="form__description" name="description" id="description" required />
+
+                            <label for="image">
+                                URL de imagen
+                            </label>
+                            <input type="url" class="form__image" name="link" id="image" required />
+
+                            <div class="form__actions">
+
+                                <button class="form__button form__button--save" type="submit">
+                                    Save
+                                </button>
+
+                                <button class="form__button form__button--cancel" type="button">
+                                    Cancel
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <section class="content">
+
+        <div class="card__container"></div>
+
+    </section>
+    <template id="card__template">
+
+        <div class="cards">
+
+            <h2 class="card__title">
+                Omar Reyes
+            </h2>
+
+
+            <img src="./images/meishoo.png" class="card__image" alt="" />
+
+
+            <p class="card__description">
+                Student
+            </p>
+
+
+            <div class="card__actions">
+
+                <button class="card__like" type="button">
+                    Like
+                </button>
+
+
+                <button class="card__delete" type="button">
+                    Eliminar
+                </button>
+
+            </div>
+
+        </div>
+
+    </template>
+
+
+    <footer>
+        <div>
+            @2026
+        </div>
+    </footer>
+
+
+    <script type="module" src="./scripts/script.js">
+    </script>
+
+</body>
+
+</html>

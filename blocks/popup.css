@@ -1,0 +1,40 @@
+.popup {
+    width: min(450px, 90%);
+
+    padding: 25px;
+
+    background: #241b38;
+
+    color: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+.popup__title {
+    margin-bottom: 20px;
+}
+
+.popup__title h2 {
+    margin: 0;
+}
+.popup__overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 9998;
+  padding: 20px;
+}
+
+.popup__overlay.popup__open {
+  display: flex;
+}
+
+.popup_container {
+  width: 100%;
+}
+

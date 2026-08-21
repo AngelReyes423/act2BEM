@@ -1,0 +1,19 @@
+
+@import url(../blocks/header.css);
+@import url(../blocks/nav.css);
+@import url(../blocks/top.css);
+@import url(../blocks/main.css);
+@import url(../blocks/popup.css);
+@import url(../blocks/form.css);
+@import url(../blocks/cards.css);
+@import url(../blocks/card__container.css);
+@import url(..//blocks/tablet.css);
+@import url(..//blocks/mobile.css);
+
+body {
+  max-width: 1200px;
+  min-width: 320px;
+  margin: 0 auto;
+  background-color: rgb(137, 127, 153);
+  color: aliceblue;
+}
