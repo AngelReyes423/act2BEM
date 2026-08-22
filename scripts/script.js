@@ -83,13 +83,15 @@ function createCard(uma) {
 
         if (likeButton.classList.contains("card__like--active")) {
             likeButton.textContent = "♥";
+               console.log(`❤️ Like en "${uma.title}"`);
         } else {
             likeButton.textContent = "♡";
-           
+             console.log(`🤍 Dislike en "${uma.title}"`);
         }
     });
         deleteButton.addEventListener("click", () => {
         deleteButton.closest(".cards").remove();
+             console.log(`🗑️ Eliminada: "${uma.title}"`);
     });
 
     container.prepend(card);

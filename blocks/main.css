@@ -5,3 +5,8 @@ width: 208px;
   border-radius: 20px ;
 
 } 
+.content{
+  width: 94%;
+   max-width: 1200px;
+     margin: 0 auto;
+}

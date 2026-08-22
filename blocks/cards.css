@@ -1,104 +1,127 @@
 .cards {
     position: relative;
-
     display: flex;
     flex-direction: column;
-
     background: #241b38;
-
     border-radius: 18px;
-
     overflow: hidden;
-
-    padding-bottom: 15px;
-
+    padding: 0 0 15px 0;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    margin: 10px 0;
+    max-width: 100%;
 }
-
 .card__image {
     width: 100%;
     height: 260px;
-
     object-fit: cover;
-
     display: block;
 }
 
 
-
 .card__title {
-    margin: 15px 15px 5px;
-
+     margin: 15px 15px 5px;
     color: white;
-
     font-size: 20px;
+    padding: 0 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 100%;
 }
 
 .card__description {
-    margin: 0 15px;
-
+    margin: 0 15px 10px;
     color: #bdb5d0;
-
-    font-size: 20px;
+    font-size: 16px;
+    padding: 0 5px;
+    max-height: 4.5em;
+       line-height: 1.5;
+    overflow: hidden;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .card__actions {
     display: flex;
     align-items: center;
-    gap: 30px;
-    
+    gap: 15px;
+    justify-content: space-between;
+    padding: 10px 20px 5px;
 }
 .card__like {
-    padding: 7px 12px;
-
+ padding: 12px 20px;
     border: none;
-    border-radius: 8px;
-
+    border-radius: 12px;
     background: #d94c5c;
     color: white;
-
-    font-size: 13px;
-
+    font-size: 20px;
+    font-weight: bold;
     cursor: pointer;
-
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
+    transition: all 0.3s ease;
+    min-width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      line-height: 1;
+    box-shadow: 0 4px 12px rgba(217, 76, 92, 0.3);
 }
 
 .card__like:hover {
        background: #ed6575;
-    transform: translateY(-2px);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(217, 76, 92, 0.4);
 }
 
 .card__like--active {
-    color: #faf7f8;
+    background: #c0392b;
+    color: #fff;
 }
 
 .card__delete {
-    padding: 7px 12px;
-
+  padding: 12px 20px;
     border: none;
-    border-radius: 8px;
-
-    background: #d94c5c;
+    border-radius: 12px;
+    background: #e74c3c;
     color: white;
-
-    font-size: 13px;
-
+    font-size: 20px;
+    font-weight: bold;
     cursor: pointer;
-
-    transition:
-        background 0.2s ease,
-        transform 0.2s ease;
+    transition: all 0.3s ease;
+    min-width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+      line-height: 1;
 }
 
 .card__delete:hover {
-    background: #ed6575;
-    transform: translateY(-2px);
+      background: #c0392b;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(231, 76, 60, 0.4);
+
 }
 
+.card__details {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #4a3f6b;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 4px 12px rgba(74, 63, 107, 0.3);
+}
+.card__details:hover {
+    background: #5f5290;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(74, 63, 107, 0.4);
+}
